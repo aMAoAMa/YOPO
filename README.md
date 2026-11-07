@@ -1,4 +1,13 @@
 
+
+## 原作者与项目来源
+
+本项目的原始上游为 [TJU-Aerial-Robotics/YOPO](https://github.com/TJU-Aerial-Robotics/YOPO)，原作者团队：[TJU Aerial Robotics](https://github.com/TJU-Aerial-Robotics)。本仓库的 README 对应上游 [YOPO-Simple 分支](https://github.com/TJU-Aerial-Robotics/YOPO/tree/YOPO-Simple)。
+
+原论文作者：Junjie Lu、Xuewei Zhang、Hongming Shen、Liwen Xu、Bailing Tian。硬件设计作者：[@Mioulo](https://github.com/Mioulo)。
+
+子项目来源：`Controller` 的原说明致谢 [HKUST Aerial Robotics / Fast-Planner](https://github.com/HKUST-Aerial-Robotics/Fast-Planner)；`Simulator` 的部分地图生成代码基于 [HKUST Aerial Robotics / mockamap](https://github.com/HKUST-Aerial-Robotics/mockamap)。原有许可证见 [LICENSE](LICENSE)。
+
 # You Only Plan Once
 
 Original Paper: [You Only Plan Once: A Learning-Based One-Stage Planner With Guidance Learning](https://ieeexplore.ieee.org/document/10528860)
